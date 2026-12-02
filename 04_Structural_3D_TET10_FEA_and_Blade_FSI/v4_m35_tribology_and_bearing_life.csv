@@ -1,0 +1,5 @@
+element_id,contact_MPa,pv_MPa_m_s,pv_sf,service_life_h,passes_50h_gate
+TRIB_01_16x_Igus_JFM040506_Blade_Bushings,1.313,0.2912,1.167,208.6,True
+TRIB_02_4x_Igus_JFM030405_XY_Guide_Bushings,0.782,0.007,48.29,7714.5,True
+TRIB_03_Drive_Flanged_F6800_2RS_Bearing,0.0,0.0,9.99,69019.4,True
+TRIB_04_ControlRing_6707_2RS_Bearing,0.0,0.0,9.99,99999.0,True

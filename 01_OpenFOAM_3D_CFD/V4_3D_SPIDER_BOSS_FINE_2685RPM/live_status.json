@@ -1,0 +1,23 @@
+{
+  "case_id": "V4_3D_SPIDER_BOSS_FINE_2685RPM",
+  "mesh_tier": "fine",
+  "drive_folder_id": null,
+  "drive_folder_url": null,
+  "reason": "periodic_30min",
+  "sync_index": 11,
+  "updated_utc": "2026-11-30T18:46:51Z",
+  "committed_restart_time_dir": "0.0067032",
+  "committed_restart_time_s": 0.0067032,
+  "end_time_s": 0.06703911,
+  "progress_pct": 10.0,
+  "archived_new_restart": false,
+  "restart_archive_mib": 0.0,
+  "incremental_files_copied": 9,
+  "sync_wall_sec": 0.09,
+  "latest_force_time_s": 0.00782,
+  "Fx_full_span_N": -0.4378,
+  "Fy_full_span_N": 20.2021,
+  "T_3d_cfd_N": 20.2069,
+  "Fz_half_span_N": 0.5398,
+  "spider_force_mag_N": 0.0189
+}

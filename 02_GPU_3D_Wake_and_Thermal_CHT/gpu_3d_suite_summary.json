@@ -1,0 +1,123 @@
+{
+  "schema_version": "2.0.0",
+  "hardware": {
+    "backend": "pytorch_cuda",
+    "device": "cuda:0",
+    "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "vram_gb": 94.97,
+    "grid_shape": [
+      224,
+      224,
+      160
+    ],
+    "total_voxels": 8028160,
+    "n_steps": 900
+  },
+  "elapsed_wall_s": 110.77,
+  "G0_single_rotor_calibration": {
+    "v4_target_thrust_N": 13.1741,
+    "calibrated_momentum_flux_N": 0.0169,
+    "force_gain_calib": 1.15,
+    "peak_downwash_mps": 12.29
+  },
+  "G1_quad_cyclouav_3d_wake": {
+    "gross_4rotor_thrust_N": 52.696,
+    "fuselage_download_pct": 6.5,
+    "net_installed_vehicle_thrust_N": 49.271,
+    "vehicle_auw_N": 28.439,
+    "installed_vehicle_TW": 1.732,
+    "gust_8mps_body_tilt_deg": 0.0,
+    "vtk_files": [
+      "GPU_G1_QuadCycloUAV_Hover_3D.vtk",
+      "GPU_G1_QuadCycloUAV_8mpsGust_ZeroTilt_3D.vtk"
+    ]
+  },
+  "G2_wall_and_ground_proximity": {
+    "wall_inspection_sweep": [
+      {
+        "d_over_D": 0.5,
+        "wall_clearance_mm": 0.0,
+        "T_over_T_free_air": 1.0424,
+        "peak_downwash_mps": 11.65
+      },
+      {
+        "d_over_D": 1.0,
+        "wall_clearance_mm": 100.0,
+        "T_over_T_free_air": 1.0448,
+        "peak_downwash_mps": 11.06
+      },
+      {
+        "d_over_D": 2.0,
+        "wall_clearance_mm": 300.0,
+        "T_over_T_free_air": 1.034,
+        "peak_downwash_mps": 11.66
+      }
+    ],
+    "ground_effect_sweep": [
+      {
+        "h_over_D": 0.75,
+        "ground_height_mm": 150.0,
+        "T_IGE_over_OGE": 1.1096
+      },
+      {
+        "h_over_D": 1.5,
+        "ground_height_mm": 300.0,
+        "T_IGE_over_OGE": 1.0746
+      },
+      {
+        "h_over_D": 3.0,
+        "ground_height_mm": 600.0,
+        "T_IGE_over_OGE": 1.0292
+      }
+    ]
+  },
+  "G3_motor_esc_3d_thermal": {
+    "slipstream_cooling_vel_mps": 5.4,
+    "h_conv_3d_cfd_W_m2K": 66.69,
+    "T_motor_can_ss_C": 82.61,
+    "T_winding_3d_cfd_ss_C": 105.24,
+    "T_esc_mosfet_3d_cfd_ss_C": 44.76,
+    "class_H_insulation_limit_C": 180.0,
+    "conservative_gate_limit_C": 115.0,
+    "passes_115C_gate": true,
+    "vtk_file": "GPU_G3_Motor_ESC_3D_Thermal_600s.vtk"
+  },
+  "G4_vectoring_360_3d_polar": [
+    {
+      "commanded_deg": 0.0,
+      "measured_3d_jet_thrust_deg": 0.0,
+      "angular_tracking_error_deg": 0.0,
+      "peak_jet_speed_mps": 3.43
+    },
+    {
+      "commanded_deg": 60.0,
+      "measured_3d_jet_thrust_deg": 60.01,
+      "angular_tracking_error_deg": 0.01,
+      "peak_jet_speed_mps": 8.55
+    },
+    {
+      "commanded_deg": 90.0,
+      "measured_3d_jet_thrust_deg": 90.0,
+      "angular_tracking_error_deg": 0.0,
+      "peak_jet_speed_mps": 8.66
+    },
+    {
+      "commanded_deg": 135.0,
+      "measured_3d_jet_thrust_deg": 135.0,
+      "angular_tracking_error_deg": 0.0,
+      "peak_jet_speed_mps": 7.96
+    },
+    {
+      "commanded_deg": 180.0,
+      "measured_3d_jet_thrust_deg": 180.0,
+      "angular_tracking_error_deg": 0.0,
+      "peak_jet_speed_mps": 3.43
+    },
+    {
+      "commanded_deg": 270.0,
+      "measured_3d_jet_thrust_deg": 270.0,
+      "angular_tracking_error_deg": 0.0,
+      "peak_jet_speed_mps": 8.66
+    }
+  ]
+}

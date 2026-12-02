@@ -1,0 +1,7 @@
+case_id,manoeuvre,rpm,t90_aero_ms,t_settle_5pct_ms,gate_limit_ms,min_bec_voltage_V,peak_dual_servo_current_A,static_stall_sf_drooped,dynamic_slew_sf_drooped,passes_gate
+STEP_01_SMALL_10DEG_TRIM,10° Fine Attitude Vector Trim @ 2685 RPM,2685.0,21.2,30.1,35.0,7.829,2.017,2.37,1.89,True
+STEP_02_PITCH_45DEG_SLEW,45° Forward Transition Vector Step @ 2685 RPM,2685.0,61.2,65.8,95.0,7.787,2.5,2.35,1.88,True
+STEP_03_QUADRANT_90DEG_VECTOR,90° Full Quadrant Thrust Vector Slew @ 2685 RPM,2685.0,89.3,98.1,140.0,7.787,2.5,2.35,1.88,True
+STEP_04_COLLECTIVE_0_TO_100_NOM,0 -> 100% Collective Thrust Step @ 2685 RPM,2685.0,89.6,96.1,120.0,7.885,1.35,2.38,1.91,True
+STEP_05_COLLECTIVE_0_TO_100_105PCT,0 -> 100% Collective Step @ 2819.3 RPM (105% Overspeed),2819.25,92.3,99.1,135.0,7.885,1.35,2.16,1.73,True
+STEP_06_POLAR_180DEG_REVERSAL,180° Coordinated Polar Arc Reversal @ 2685 RPM,2685.0,156.9,168.9,210.0,7.787,2.5,2.35,1.88,True

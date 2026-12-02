@@ -1,0 +1,20 @@
+{
+  "case_id": "V4_3D_SPIDER_BOSS_FINE_2685RPM",
+  "design_version": "CycloProp-S2-v4.0-RevB",
+  "solver": "overPimpleDyMFoam",
+  "mesh_tier": "fine",
+  "dz_gap_mm": 0.1782,
+  "cells_across_1mm_gap": 5.61,
+  "rpm": 2685.0,
+  "e_mm": 7.8113,
+  "n_revs": 3.0,
+  "steps_per_rev": 600,
+  "total_steps": 1800,
+  "write_interval_steps": 90,
+  "vtk_interval_steps": 300,
+  "dt_s": 3.7243947858473e-05,
+  "t_spinup_end_s": 0.0111731843575419,
+  "end_time_s": 0.0670391061452514,
+  "nprocs": 24,
+  "span_multiplier": 2.0
+}

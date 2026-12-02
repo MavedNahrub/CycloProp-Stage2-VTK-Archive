@@ -1,0 +1,6 @@
+mode_id,bom_line_id,fn_0rpm_Hz,fn_2685rpm_Hz,min_sep_1_2_4P_pct,min_sep_1_to_8P_pct,peak_whirl_or_forced_mm,passes_modal_gate
+MODE_01_Hollow_Shaft_BoltedCups,MB-03/14,269.1,270.12,50.91,24.55,0.0011,True
+MODE_02_CFRP_Truss_BondedStandoffs,MB-14,238.92,238.92,33.47,33.26,0.0082,True
+MODE_03_GT2_12mm_Belt_TightSpan,MB-05,436.77,436.77,144.01,22.0,0.0145,True
+MODE_04_SolidCore_Blade_PinnedFlap,MB-01,450.2,450.2,151.51,25.75,0.0112,True
+MODE_05_Pitch_Linkage_Torsion,MB-11,890.9,890.9,397.71,148.85,0.0048,True
